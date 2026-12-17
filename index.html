@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GyBlood : relier banques de sang, hôpitaux et donneurs au Cameroun</title>
+<meta name="claude:search" content="Page de présentation de GyBlood (Give Your Blood), une plateforme en phase de test qui relie banques de sang, hôpitaux et donneurs au Cameroun. On y lit le problème en chiffres, les fonctionnalités, le fonctionnement, une FAQ, et on peut préparer un message pour donner son avis. Style sobre, fond clair, accent rouge sombre.">
+<meta name="description" content="GyBlood relie les banques de sang, les hôpitaux et les donneurs au Cameroun : stocks visibles, donneurs compatibles par ville, comptes validés. Plateforme en phase de test, avis bienvenus.">
+<meta property="og:title" content="GyBlood : relier banques de sang, hôpitaux et donneurs au Cameroun">
+<meta property="og:description" content="Stocks visibles, donneurs compatibles par ville, comptes validés. Plateforme en phase de test, avis bienvenus.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/logo.png">
+<meta name="twitter:card" content="summary">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/regular/style.css">
+<script>document.documentElement.classList.add('js');</script>
+<style>
+:root{--bg:#FFFFFF;--surface:#F6F4F1;--border:#E6E1DA;--text:#111827;--muted:#5B6470;--accent:#A3141F;--accent-hover:#8A1019;--ease:cubic-bezier(0.22,1,0.36,1)}
+*{box-sizing:border-box;margin:0;font-style:normal}
+html{scroll-behavior:smooth;scroll-padding-top:96px}
+body{background:var(--bg);color:var(--text);font-family:'Manrope',system-ui,sans-serif;font-size:16px;line-height:24px;font-weight:400;-webkit-font-smoothing:antialiased}
+h1,h2,h3{text-wrap:balance}p,li,summary{text-wrap:pretty}
+a{color:inherit}
+.heading-1{font-size:60px;line-height:60px;font-weight:600}
+.heading-3{font-size:36px;line-height:40px;font-weight:600}
+.heading-5{font-size:24px;line-height:32px;font-weight:600}
+.heading-6{font-size:20px;line-height:28px;font-weight:600}
+.title-2{font-size:18px;line-height:28px;font-weight:500}
+.title-3{font-size:16px;line-height:24px;font-weight:500}
+.body-3{font-size:16px;line-height:24px;font-weight:400}
+.body-5{font-size:14px;line-height:20px;font-weight:500}
+.body-6{font-size:14px;line-height:20px;font-weight:400}
+.button-md{font-size:16px;line-height:24px;font-weight:600}
+.button-sm{font-size:14px;line-height:20px;font-weight:600}
+.caption-1{font-size:14px;line-height:20px;font-weight:500}
+.caption-3{font-size:12px;line-height:16px;font-weight:600}
+.caption-5{font-size:12px;line-height:16px;font-weight:400}
+.muted{color:var(--muted)}
+.container{max-width:1120px;margin:0 auto;padding:0 24px}
+.skip{position:absolute;left:16px;top:-80px;background:var(--text);color:#fff;padding:8px 12px;border-radius:8px;z-index:100;text-decoration:none}
+.skip:focus{top:16px}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:4px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:8px 12px;border-radius:12px;border:1px solid transparent;background:var(--accent);color:#fff;text-decoration:none;cursor:pointer;font-family:inherit;transition:background-color 300ms var(--ease),transform 500ms var(--ease)}
+.btn:hover{background:var(--accent-hover);transform:translateY(-2px)}
+.btn:active{transform:scale(0.98)}
+.btn-sm{min-height:40px}
+.btn-ghost{background:var(--bg);color:var(--text);border-color:var(--border)}
+.btn-ghost:hover{background:var(--surface)}
+.reveal{opacity:1}
+.js .reveal{opacity:0;transform:translateY(32px);transition:opacity 700ms var(--ease),transform 700ms var(--ease)}
+.js .reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js .reveal{transform:none;transition:opacity 300ms linear}.btn:hover{transform:none}.word{transition:none!important}}
+</style>
+</head>
+<body>
+<a class="skip button-sm" href="#contenu">Aller au contenu</a>
+
+<!-- Navigation -->
+<style>
+.nav-wrap{position:fixed;top:16px;left:0;right:0;display:flex;justify-content:center;z-index:50;padding:0 16px;pointer-events:none}
+.nav{pointer-events:auto;display:flex;align-items:center;gap:24px;padding:8px 12px;background:rgba(255,255,255,0.72);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid var(--border);border-radius:16px}
+.logo{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:700;font-size:18px;line-height:28px;color:var(--accent)}
+.logo i{font-size:20px}
+.nav ul{list-style:none;padding:0;display:flex;gap:4px}
+.nav ul a{display:block;padding:8px 12px;border-radius:8px;text-decoration:none;color:var(--muted);transition:color 300ms var(--ease),background-color 300ms var(--ease)}
+.nav ul a:hover{color:var(--text);background:var(--surface)}
+.nav ul a[aria-current="true"]{color:var(--text);background:var(--surface)}
+.toggle{display:none;width:40px;height:40px;border:1px solid var(--border);background:var(--bg);border-radius:12px;cursor:pointer;position:relative;padding:0}
+.toggle span{position:absolute;left:12px;right:12px;height:2px;background:var(--text);border-radius:2px;transition:transform 500ms var(--ease),opacity 300ms var(--ease)}
+.toggle span:nth-child(1){top:14px}.toggle span:nth-child(2){top:19px}.toggle span:nth-child(3){top:24px}
+.toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(5px) rotate(45deg)}
+.toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-5px) rotate(-45deg)}
+.panel{position:fixed;inset:0;z-index:40;background:rgba(255,255,255,0.94);backdrop-filter:blur(24px);-webkit-backdrop-filter:blur(24px);padding:96px 24px 32px;display:flex;flex-direction:column;gap:8px;opacity:0;visibility:hidden;transition:opacity 500ms var(--ease),visibility 500ms}
+.panel.open{opacity:1;visibility:visible}
+.panel a.pl{display:block;padding:12px 0;text-decoration:none;color:var(--text);opacity:0;transform:translateY(24px);transition:opacity 500ms var(--ease),transform 500ms var(--ease)}
+.panel.open a.pl{opacity:1;transform:none}
+.panel.open a.pl:nth-child(1){transition-delay:0ms}.panel.open a.pl:nth-child(2){transition-delay:60ms}.panel.open a.pl:nth-child(3){transition-delay:120ms}.panel.open a.pl:nth-child(4){transition-delay:180ms}.panel.open a.pl:nth-child(5){transition-delay:240ms}.panel.open a.pl:nth-child(6){transition-delay:300ms}
+@media (max-width:860px){.nav ul,.nav .btn-sm{display:none}.toggle{display:block}.nav{justify-content:space-between;width:100%;max-width:420px}}
+@media (prefers-reduced-motion:reduce){.panel a.pl{transform:none}}
+</style>
+<header class="nav-wrap">
+  <nav class="nav" aria-label="Navigation principale">
+    <a class="logo" href="#hero" aria-label="GyBlood, retour en haut"><img src="assets/logo.png" alt="" width="28" height="28" style="display:block">GyBlood</a>
+    <ul class="body-5">
+      <li><a href="#probleme">Le problème</a></li>
+      <li><a href="#fonctionnalites">Fonctionnalités</a></li>
+      <li><a href="#fonctionnement">Fonctionnement</a></li>
+      <li><a href="#faq">Questions</a></li>
+    </ul>
+    <a class="btn btn-sm button-sm" href="#fonctionnement">Comment ça marche</a>
+    <button class="toggle" id="toggle" aria-expanded="false" aria-controls="panel" aria-label="Ouvrir le menu"><span></span><span></span><span></span></button>
+  </nav>
+</header>
+<div class="panel" id="panel" aria-hidden="true">
+  <a class="pl heading-5" href="#probleme">Le problème</a>
+  <a class="pl heading-5" href="#fonctionnalites">Fonctionnalités</a>
+  <a class="pl heading-5" href="#fonctionnement">Fonctionnement</a>
+  <a class="pl heading-5" href="#faq">Questions</a>
+  <a class="pl heading-5" href="#avis">Donner un avis</a>
+</div>
+
+<main id="contenu">
+
+<!-- Hero -->
+<style>
+#hero{padding:160px 0 96px}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,0.9fr);gap:64px;align-items:center}
+.hero-copy h1{max-width:680px;background:linear-gradient(90deg,#000000,#666666);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+.hero-copy .sub{max-width:680px;margin-top:24px;color:var(--muted)}
+.hero-actions{margin-top:32px;display:flex;flex-wrap:wrap;align-items:center;gap:16px}
+.link{color:var(--text);text-underline-offset:4px;font-weight:500}
+.proof{margin-top:32px;display:inline-flex;align-items:center;gap:12px;padding:12px 16px;background:var(--surface);border:1px solid var(--border);border-radius:12px;max-width:520px}
+.proof i{font-size:24px;color:var(--accent);flex:none}
+.phone{width:100%;max-width:264px;margin:0 auto;background:var(--text);border-radius:32px;padding:8px}
+.screen{background:var(--bg);border-radius:24px;padding:16px;min-height:420px;display:flex;flex-direction:column;gap:8px}
+.scr-top{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:4px}
+.mock-row{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:8px 12px;background:var(--surface);border:1px solid var(--border);border-radius:8px}
+.grp{font-weight:700}
+.chip{display:inline-flex;align-items:center;gap:4px;padding:2px 8px;border-radius:999px}
+.ok{background:#E8F3EC;color:#14532D}.low{background:#FDF1DC;color:#7A4B00}.out{background:#FBE9E9;color:#8A1C1C}
+.donor{display:flex;align-items:center;gap:12px;padding:8px 12px;background:var(--surface);border:1px solid var(--border);border-radius:8px}
+.donor i{font-size:24px;color:var(--accent);flex:none}
+.slot{display:flex;flex-direction:column;align-items:center;gap:12px}
+.cap{color:var(--muted);text-align:center}
+@media (max-width:860px){#hero{padding:112px 0 64px}.hero-grid{grid-template-columns:minmax(0,1fr);gap:48px}.heading-1{font-size:36px;line-height:40px}.hide-m{display:none}}
+</style>
+<section id="hero" aria-labelledby="h-hero">
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <h1 class="heading-1 reveal" id="h-hero">Du stock de sang au rendez-vous<br class="hide-m"> à l'hôpital, en quelques minutes</h1>
+      <p class="sub title-2 reveal">GyBlood montre la disponibilité du sang dans les banques de sang. Si votre groupe manque, trouvez les donneurs compatibles les plus proches et réservez un rendez-vous à l'hôpital le plus proche.</p>
+      <div class="hero-actions reveal">
+        <a class="btn button-md" href="#fonctionnement">Voir comment ça marche <i class="ph ph-arrow-down" aria-hidden="true"></i></a>
+        <span class="caption-1 muted">Version de test, pas encore en service</span>
+      </div>
+      <div class="proof reveal">
+        <i class="ph ph-chart-bar" aria-hidden="true"></i>
+        <p class="body-5"><strong>47 %</strong> des besoins en poches de sang couverts au Cameroun en 2025 (CNTS)</p>
+      </div>
+    </div>
+    <div class="reveal slot">
+      <div class="phone"><img class="shot" src="assets/patient.jpg" alt="Écran d'accueil patient de GyBlood : demander du sang, consulter les stocks, carte des donneurs, mes rendez vous" width="420" height="858"></div>
+      <p class="caption-5 cap">Accueil patient, application mobile (compte de démonstration)</p>
+    </div>
+  </div>
+</section>
+
+<!-- Problème -->
+<style>
+.sec{padding:96px 0}
+.sec-alt{background:var(--surface)}
+.sec-head{max-width:680px;margin-bottom:48px}
+.sec-head p{margin-top:16px;color:var(--muted)}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.grid4{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.card{background:var(--bg);border:1px solid var(--border);border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:12px}
+.sec-alt .card{background:var(--bg)}
+.stat{font-size:48px;line-height:1;font-weight:600;color:var(--accent)}
+.icon-box{width:48px;height:48px;border-radius:12px;background:var(--surface);border:1px solid var(--border);display:flex;align-items:center;justify-content:center;font-size:24px;color:var(--accent)}
+@media (max-width:860px){.sec{padding:64px 0}.grid3,.grid4{grid-template-columns:minmax(0,1fr)}.heading-3{font-size:30px;line-height:36px}.sec-head{margin-bottom:32px}}
+@media (min-width:861px) and (max-width:1100px){.grid4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="sec sec-alt" id="probleme" aria-labelledby="h-probleme">
+  <div class="container">
+    <div class="sec-head reveal">
+      <h2 class="heading-3" id="h-probleme">Aujourd'hui, trouver du sang repose sur le téléphone et la chance</h2>
+      <p class="title-2">Le sang vient uniquement de donneurs, et les besoins dépassent largement ce qui est collecté.</p>
+    </div>
+    <div class="grid3">
+      <article class="card reveal"><span class="stat">47 %</span><p class="title-3">des besoins en poches de sang couverts en 2025</p><p class="body-6 muted">187 224 poches collectées sur environ 400 000 nécessaires par an, selon le CNTS.</p></article>
+      <article class="card reveal"><span class="stat">80 à 90 %</span><p class="title-3">des dons viennent de donneurs de remplacement</p><p class="body-6 muted">Ce sont des personnes sollicitées par la famille au moment du besoin, ou en situation d'urgence.</p></article>
+      <article class="card reveal"><span class="stat">2 à 3</span><p class="title-3">donneurs de remplacement demandés avant de délivrer une poche</p><p class="body-6 muted">C'est ce que décrit la start up camerounaise Infiuss pour de nombreuses banques de sang.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- Tagline reveal -->
+<style>
+#tagline{padding:96px 0}
+.tag-text{max-width:680px}
+.word{opacity:0.3;transition:opacity 500ms var(--ease)}
+.word.on{opacity:1}
+@media (max-width:860px){#tagline{padding:64px 0}}
+</style>
+<section id="tagline" aria-label="Notre idée">
+  <div class="container">
+    <p class="tag-text heading-3" id="tagtext">Le sang ne se fabrique pas. Il vient d'un donneur, au bon moment, au bon endroit. GyBlood raccourcit le chemin entre les deux.</p>
+  </div>
+</section>
+
+<!-- Fonctionnalités -->
+<style>
+.later{margin-top:32px;display:flex;flex-wrap:wrap;align-items:center;gap:12px;padding:16px 24px;border:1px solid var(--border);border-radius:16px;background:var(--bg)}
+.badge{display:inline-block;padding:2px 8px;border-radius:999px;background:var(--surface);border:1px solid var(--border)}
+</style>
+<section class="sec sec-alt" id="fonctionnalites" aria-labelledby="h-fonc">
+  <div class="container">
+    <div class="sec-head reveal">
+      <h2 class="heading-3" id="h-fonc">Ce que GyBlood fait aujourd'hui</h2>
+      <p class="title-2">Six fonctions pour réduire le temps entre un besoin de sang et un don.</p>
+    </div>
+    <div class="grid4">
+      <article class="card reveal"><div class="icon-box"><i class="ph ph-hospital" aria-hidden="true"></i></div><h3 class="title-2">Stocks visibles</h3><p class="body-6 muted">Les banques de sang publient leurs stocks. Le patient voit où il y a du sang avant de se déplacer.</p></article>
+      <article class="card reveal"><div class="icon-box"><i class="ph ph-map-pin" aria-hidden="true"></i></div><h3 class="title-2">Donneurs compatibles proches</h3><p class="body-6 muted">La recherche trie les donneurs de la ville par disponibilité, pour viser d'abord les plus proches.</p></article>
+      <article class="card reveal"><div class="icon-box"><i class="ph ph-shield-check" aria-hidden="true"></i></div><h3 class="title-2">Comptes validés</h3><p class="body-6 muted">Un administrateur valide les comptes. Le donneur joint une attestation de test de groupe sanguin.</p></article>
+      <article class="card reveal"><div class="icon-box"><i class="ph ph-calendar-check" aria-hidden="true"></i></div><h3 class="title-2">Rendez-vous à l'hôpital</h3><p class="body-6 muted">Le patient réserve un créneau à l'hôpital le plus proche. Fonction déjà disponible dans la version de test.</p></article>
+      <article class="card reveal"><div class="icon-box"><i class="ph ph-megaphone" aria-hidden="true"></i></div><h3 class="title-2">Campagnes de don</h3><p class="body-6 muted">Les hôpitaux publient des campagnes avec lieu, dates et objectif de dons. Les donneurs voient celles qui sont près d'eux.</p></article>
+      <article class="card reveal"><div class="icon-box"><i class="ph ph-clock-countdown" aria-hidden="true"></i></div><h3 class="title-2">Dons espacés</h3><p class="body-6 muted">Un délai minimal entre deux dons est appliqué, selon les normes réglementaires du CNTS.</p></article>
+    </div>
+    <div class="later reveal">
+      <span class="badge caption-3">En réflexion</span>
+      <p class="body-5">Financement des campagnes par des sponsors (entreprises, ONG) et paiement mobile avec MTN MoMo et Orange Money. Pas encore disponible.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Fonctionnement -->
+<style>
+.steps{list-style:none;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+.steps li{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:12px}
+.num{width:40px;height:40px;border-radius:999px;background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center}
+.screens{margin:64px auto 0;max-width:960px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;align-items:start}
+img.shot{display:block;width:100%;height:auto;border-radius:24px}
+@media (max-width:1060px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:860px){.steps,.screens{grid-template-columns:minmax(0,1fr)}.screens{margin-top:48px}}
+</style>
+<section class="sec" id="fonctionnement" aria-labelledby="h-fct">
+  <div class="container">
+    <div class="sec-head reveal">
+      <h2 class="heading-3" id="h-fct">Le parcours d'un patient, étape par étape</h2>
+      <p class="title-2">De la recherche de sang au rendez-vous, sans passer par une dizaine d'appels.</p>
+    </div>
+    <ol class="steps">
+      <li class="reveal"><span class="num title-3">1</span><h3 class="title-2">Consulter les stocks</h3><p class="body-6 muted">Le patient voit la disponibilité du sang dans les banques de sang, groupe par groupe.</p></li>
+      <li class="reveal"><span class="num title-3">2</span><h3 class="title-2">Chercher un donneur</h3><p class="body-6 muted">Si le sang n'est pas disponible, il cherche les donneurs compatibles les plus proches de lui.</p></li>
+      <li class="reveal"><span class="num title-3">3</span><h3 class="title-2">Réserver un rendez-vous</h3><p class="body-6 muted">Il prend rendez-vous à l'hôpital le plus proche pour que le don ait lieu.</p></li>
+      <li class="reveal"><span class="num title-3">4</span><h3 class="title-2">Donner en milieu médical</h3><p class="body-6 muted">Le don a lieu à l'hôpital, dans un cadre médical.</p></li>
+    </ol>
+    <div class="screens">
+      <div class="reveal slot">
+        <div class="phone"><img class="shot" src="assets/patient.jpg" alt="Accueil patient : demander du sang, consulter les stocks des banques de sang, carte des donneurs" width="420" height="858" loading="lazy"></div>
+        <p class="caption-5 cap">Étapes 1 et 2 : consulter les stocks, demander du sang</p>
+      </div>
+      <div class="reveal slot">
+        <div class="phone"><img class="shot" src="assets/carte.jpg" alt="Carte des donneurs : recherche par groupe, rhésus et rayon de 5 à 20 kilomètres autour de Douala" width="420" height="642" loading="lazy"></div>
+        <p class="caption-5 cap">Étape 2 : chercher un donneur compatible dans un rayon de 5 à 20 km</p>
+      </div>
+      <div class="reveal slot">
+        <div class="phone"><img class="shot" src="assets/fiche.jpg" alt="Fiche donneur : groupe sanguin, distance et bouton demander un don" width="420" height="525" loading="lazy"></div>
+        <p class="caption-5 cap">Fiche du donneur : groupe sanguin, distance, demande de don</p>
+      </div>
+    </div>
+    <p class="caption-5 muted" style="text-align:center;margin-top:24px">Captures de l'application en version de test, avec des comptes de démonstration.</p>
+  </div>
+</section>
+
+<!-- Profils -->
+<style>
+.prof{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;align-items:start}
+@media (min-width:861px) and (max-width:1060px){.prof{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:860px){.prof{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sec sec-alt" id="profils" aria-labelledby="h-prof">
+  <div class="container">
+    <div class="sec-head reveal">
+      <h2 class="heading-3" id="h-prof">Une application pour trois profils</h2>
+      <p class="title-2">Les patients cherchent, les donneurs se rendent disponibles, les hôpitaux et banques de sang gèrent leurs stocks et leurs campagnes.</p>
+    </div>
+    <div class="prof">
+      <div class="reveal slot">
+        <div class="phone"><img class="shot" src="assets/dispo.jpg" alt="Écran donneur : bouton je suis disponible et partage de position pour apparaître sur la carte des patients" width="420" height="856" loading="lazy"></div>
+        <h3 class="title-2" style="text-align:center">Le donneur choisit quand il est disponible</h3>
+        <p class="body-6 muted" style="text-align:center">Il active sa disponibilité et le partage de sa position pour apparaître sur la carte des patients compatibles proches.</p>
+      </div>
+      <div class="reveal slot">
+        <div class="phone"><img class="shot" src="assets/inscription.jpg" alt="Inscription donneur : nom, sexe, groupe sanguin, rhésus, téléphone et attestation de test de groupe sanguin" width="420" height="868" loading="lazy"></div>
+        <h3 class="title-2" style="text-align:center">Un groupe sanguin justifié</h3>
+        <p class="body-6 muted" style="text-align:center">À l'inscription, le donneur joint une attestation de test de groupe sanguin, visible uniquement par l'administration.</p>
+      </div>
+      <div class="reveal slot">
+        <div class="phone"><img class="shot" src="assets/banque.jpg" alt="Espace banque de sang : stocks par groupe sanguin et bouton pour mettre à jour les stocks" width="420" height="857" loading="lazy"></div>
+        <h3 class="title-2" style="text-align:center">La banque de sang tient ses stocks</h3>
+        <p class="body-6 muted" style="text-align:center">Elle renseigne ses poches par groupe sanguin, ce que les patients consultent ensuite.</p>
+      </div>
+      <div class="reveal slot">
+        <div class="phone"><img class="shot" src="assets/campagne.jpg" alt="Espace hôpital : formulaire de nouvelle campagne avec visuel, titre, lieu, dates, objectif de dons et description" width="420" height="822" loading="lazy"></div>
+        <h3 class="title-2" style="text-align:center">L'hôpital publie ses campagnes</h3>
+        <p class="body-6 muted" style="text-align:center">Titre, lieu, dates, objectif en nombre de dons, visuel et description. Les donneurs voient les campagnes près de chez eux.</p>
+      </div>
+    </div>
+    <p class="caption-5 muted" style="text-align:center;margin-top:24px">Captures de la version de test, avec des comptes de démonstration. Sur la capture de la banque de sang, les stocks affichés à zéro ne sont pas renseignés.</p>
+  </div>
+</section>
+
+<!-- État du projet -->
+<style>
+.status{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.status .card{height:100%}
+@media (max-width:860px){.status{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sec" id="etat" aria-labelledby="h-etat">
+  <div class="container">
+    <div class="sec-head reveal">
+      <h2 class="heading-3" id="h-etat">Où en est le projet</h2>
+      <p class="title-2">GyBlood n'est pas encore en service. Voici ce qui existe et ce qui vient.</p>
+    </div>
+    <div class="status">
+      <article class="card reveal"><span class="badge caption-3" style="align-self:flex-start">En test</span><h3 class="title-2">Une version déployée pour les essais</h3><p class="body-6 muted">Application mobile et API en phase de test : authentification, profils de donneurs et recherche de donneurs à proximité.</p></article>
+      <article class="card reveal"><span class="badge caption-3" style="align-self:flex-start">Prochaine étape</span><h3 class="title-2">Un pilote avec des banques de sang</h3><p class="body-6 muted">Je cherche des hôpitaux, des professionnels de santé et des associations de donneurs pour préparer ce pilote avec moi.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<style>
+.faq{max-width:760px;display:flex;flex-direction:column;gap:8px}
+.faq details{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:0 16px}
+.faq summary{cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px 0;min-height:48px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary i{transition:transform 500ms var(--ease);flex:none}
+.faq details[open] summary i{transform:rotate(180deg)}
+.faq .ans{padding:0 0 16px;color:var(--muted)}
+</style>
+<section class="sec" id="faq" aria-labelledby="h-faq">
+  <div class="container">
+    <div class="sec-head reveal"><h2 class="heading-3" id="h-faq">Questions fréquentes</h2></div>
+    <div class="faq reveal">
+      <details><summary class="title-3">GyBlood est il déjà disponible ?<i class="ph ph-caret-down" aria-hidden="true"></i></summary><p class="ans body-3">Non. La plateforme est en phase de test. Une version est déployée pour les essais, mais elle n'est pas ouverte au public.</p></details>
+      <details><summary class="title-3">Comment un patient trouve t il du sang ?<i class="ph ph-caret-down" aria-hidden="true"></i></summary><p class="ans body-3">Il consulte d'abord les stocks des banques de sang. S'il ne trouve pas son groupe, il cherche les donneurs compatibles les plus proches, puis réserve un rendez-vous à l'hôpital le plus proche.</p></details>
+      <details><summary class="title-3">Qui peut utiliser GyBlood ?<i class="ph ph-caret-down" aria-hidden="true"></i></summary><p class="ans body-3">Les patients, les donneurs et les banques de sang, chacun avec son compte. Les hôpitaux publient des campagnes de don, que des sponsors comme des entreprises ou des ONG pourront financer. Ce financement est à l'étude.</p></details>
+      <details><summary class="title-3">Que sont les campagnes de don ?<i class="ph ph-caret-down" aria-hidden="true"></i></summary><p class="ans body-3">Un hôpital publie une campagne avec un titre, un lieu, des dates, un objectif en nombre de dons et un visuel. Les donneurs voient les campagnes près de chez eux. Des sponsors, entreprises ou ONG, pourront les financer : c'est à l'étude.</p></details>
+      <details><summary class="title-3">Comment les comptes sont ils validés ?<i class="ph ph-caret-down" aria-hidden="true"></i></summary><p class="ans body-3">Les comptes de banques de sang sont validés par un administrateur avant de pouvoir publier. Un donneur joint une attestation de test de groupe sanguin, visible uniquement par l'administration.</p></details>
+      <details><summary class="title-3">Que voit un patient d'un donneur ?<i class="ph ph-caret-down" aria-hidden="true"></i></summary><p class="ans body-3">Seulement son nom, sa position et son groupe sanguin avec le facteur rhésus, et uniquement pour les donneurs actuellement connectés.</p></details>
+      <details><summary class="title-3">GyBlood remplace t il la banque de sang et le dépistage ?<i class="ph ph-caret-down" aria-hidden="true"></i></summary><p class="ans body-3">Non. GyBlood facilite la mise en relation. Le prélèvement, les analyses et la délivrance des poches restent assurés par les établissements de santé.</p></details>
+      <details><summary class="title-3">Quel délai entre deux dons ?<i class="ph ph-caret-down" aria-hidden="true"></i></summary><p class="ans body-3">La plateforme applique un délai minimal qui suit les normes réglementaires, notamment celles du CNTS, afin de protéger les donneurs.</p></details>
+      <details><summary class="title-3">Peut on payer des frais sur GyBlood ?<i class="ph ph-caret-down" aria-hidden="true"></i></summary><p class="ans body-3">C'est à l'étude. L'idée est un paiement par MTN MoMo et Orange Money via des agrégateurs, l'argent allant aux hôpitaux et l'application ne retenant que ses frais. Rien n'est encore en service.</p></details>
+      <details><summary class="title-3">Comment donner mon avis ou proposer mon aide ?<i class="ph ph-caret-down" aria-hidden="true"></i></summary><p class="ans body-3">Utilisez le formulaire en bas de page. Il prépare un message que vous pouvez envoyer par email ou copier.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- Avis -->
+<style>
+.avis-wrap{display:grid;grid-template-columns:minmax(0,0.9fr) minmax(0,1.1fr);gap:64px;align-items:start}
+.form{background:var(--bg);border:1px solid var(--border);border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:16px}
+.field{display:flex;flex-direction:column;gap:4px}
+.field label{font-weight:500;font-size:14px;line-height:20px}
+.field input,.field select,.field textarea{font:inherit;font-size:16px;line-height:24px;padding:8px 12px;border:1px solid #B9B2A8;border-radius:8px;background:#fff;color:var(--text);transition:border-color 300ms var(--ease)}
+.field textarea{min-height:120px;resize:vertical}
+.field input:focus-visible,.field select:focus-visible,.field textarea:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.field.err input,.field.err select,.field.err textarea{border-color:#B42318}
+.errmsg{color:#B42318;font-size:14px;line-height:20px;display:none}
+.field.err .errmsg{display:block}
+.result{display:none;flex-direction:column;gap:12px}
+.result.show{display:flex}
+.result textarea{font:inherit;font-size:14px;line-height:20px;padding:12px;border:1px solid var(--border);border-radius:8px;background:var(--surface);min-height:160px;width:100%}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+@media (max-width:860px){.avis-wrap{grid-template-columns:minmax(0,1fr);gap:32px}}
+</style>
+<section class="sec sec-alt" id="avis" aria-labelledby="h-avis">
+  <div class="container avis-wrap">
+    <div class="reveal">
+      <a class="btn button-md" href="#fonctionnement" style="margin-bottom:32px">Voir comment ça marche <i class="ph ph-arrow-up" aria-hidden="true"></i></a>
+      <h2 class="heading-3" id="h-avis">Un avis sur GyBlood ?</h2>
+      <p class="title-2 muted" style="margin-top:16px;max-width:520px">Vous travaillez dans une banque de sang, un hôpital, une association de donneurs, la health tech ou le développement ? Dites moi ce qui vous serait utile et ce que vous amélioreriez.</p>
+      <ul style="margin-top:24px;padding:0;list-style:none;display:flex;flex-direction:column;gap:8px" class="body-5">
+        <li><i class="ph ph-check-circle" aria-hidden="true" style="color:var(--accent)"></i> Gratuit et sans engagement</li>
+                <li><i class="ph ph-check-circle" aria-hidden="true" style="color:var(--accent)"></i> Vos remarques orientent les prochaines fonctions</li>
+      </ul>
+    </div>
+    <div class="reveal">
+      <form class="form" id="form" novalidate>
+        <div class="field" id="f-nom"><label for="nom">Nom</label><input id="nom" name="nom" type="text" autocomplete="name" required><span class="errmsg" id="e-nom">Indiquez votre nom.</span></div>
+        <div class="field" id="f-email"><label for="email">Adresse email</label><input id="email" name="email" type="email" autocomplete="email" required><span class="errmsg" id="e-email">Saisissez une adresse email valide, par exemple nom@exemple.com.</span></div>
+        <div class="field" id="f-profil"><label for="profil">Votre profil</label>
+          <select id="profil" name="profil" required>
+            <option value="">Choisir un profil</option>
+            <option>Professionnel de santé</option>
+            <option>Banque de sang ou hôpital</option>
+            <option>Association de donneurs</option>
+            <option>Développeur ou health tech</option>
+            <option>Autre</option>
+          </select><span class="errmsg" id="e-profil">Choisissez le profil qui vous correspond.</span></div>
+        <div class="field" id="f-msg"><label for="msg">Votre avis ou vos propositions</label><textarea id="msg" name="msg" required></textarea><span class="errmsg" id="e-msg">Écrivez quelques mots, au moins 10 caractères.</span></div>
+        <input name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px">
+        <button class="btn button-md" type="submit">Envoyer mon avis <i class="ph ph-arrow-right" aria-hidden="true"></i></button>
+      </form>
+      <p class="body-5" id="status" role="status" aria-live="polite" style="margin-top:16px"></p>
+    </div>
+  </div>
+</section>
+
+<!-- Légal et sources -->
+<style>
+#legal{padding:64px 0;border-top:0}
+.legal-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px}
+.legal-grid h3{margin-bottom:12px}
+.legal-grid ul{padding:0;list-style:none;display:flex;flex-direction:column;gap:8px}
+.legal-grid a{color:var(--text);text-underline-offset:4px}
+@media (max-width:860px){.legal-grid{grid-template-columns:minmax(0,1fr);gap:32px}}
+</style>
+<section id="legal" aria-labelledby="h-legal">
+  <div class="container legal-grid">
+    <div>
+      <h2 class="title-2" id="h-legal">Confidentialité et conditions</h2>
+      <p class="body-6 muted" style="margin-top:12px">Les informations saisies dans le formulaire (nom, email, profil, message) sont envoyées par email au porteur du projet, uniquement pour répondre à votre avis. Elles ne sont ni revendues ni publiées. Une politique de confidentialité complète sera publiée avant toute mise en service. GyBlood est en phase de test. Elle ne remplace ni l'avis d'un professionnel de santé, ni les procédures des établissements de transfusion.</p>
+    </div>
+    <div>
+      <h2 class="title-2">Sources des chiffres</h2>
+      <ul class="body-6" style="margin-top:12px">
+        <li><a href="https://camerounactuel.com/alerte-le-cameroun-face-a-une-grave-penurie-de-sang/" target="_blank" rel="noopener">CNTS, collecte 2025, via Camerounactuel</a></li>
+        <li><a href="https://fr.journalducameroun.com/?p=446037" target="_blank" rel="noopener">Journal du Cameroun, part des donneurs de remplacement</a></li>
+        <li><a href="https://patient-innovation.com/post/2125" target="_blank" rel="noopener">Patient Innovation, présentation d'Infiuss</a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+</main>
+
+<style>
+footer{border-top:1px solid var(--border);padding:32px 0}
+.foot{display:flex;flex-wrap:wrap;gap:16px 24px;justify-content:space-between;align-items:center}
+.foot nav{display:flex;flex-wrap:wrap;gap:24px}
+.foot a{text-decoration:none;color:var(--muted)}.foot a:hover{color:var(--text)}
+</style>
+<footer>
+  <div class="container foot">
+    <p class="body-6 muted">GyBlood (Give Your Blood). Un projet de Agassem Sanda Florentin, Douala.</p>
+    <nav class="body-5" aria-label="Pied de page"><a href="#legal">Confidentialité</a><a href="#legal">Conditions</a><a href="#hero">Retour en haut</a></nav>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // Scroll reveals, once
+  var rev = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window) {
+    var ro = new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); ro.unobserve(e.target); } }); },{threshold:0.12,rootMargin:'0px 0px -5% 0px'});
+    rev.forEach(function(el){ ro.observe(el); });
+  } else { rev.forEach(function(el){ el.classList.add('in'); }); }
+
+  // Tagline word by word
+  var tt = document.getElementById('tagtext');
+  if (tt) {
+    var words = tt.textContent.trim().split(/\s+/);
+    tt.textContent = '';
+    var spans = words.map(function(w,i){ var s=document.createElement('span'); s.className='word'; s.textContent=w; tt.appendChild(s); if(i<words.length-1) tt.appendChild(document.createTextNode(' ')); return s; });
+    if (reduce || !('IntersectionObserver' in window)) { spans.forEach(function(s){ s.classList.add('on'); }); }
+    else {
+      var wo = new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('on'); wo.unobserve(e.target); } }); },{rootMargin:'0px 0px -45% 0px',threshold:0});
+      spans.forEach(function(s){ wo.observe(s); });
+    }
+  }
+
+  // Menu
+  var toggle=document.getElementById('toggle'), panel=document.getElementById('panel');
+  function setMenu(open){ toggle.setAttribute('aria-expanded',open?'true':'false'); toggle.setAttribute('aria-label',open?'Fermer le menu':'Ouvrir le menu'); panel.classList.toggle('open',open); panel.setAttribute('aria-hidden',open?'false':'true'); document.body.style.overflow=open?'hidden':''; }
+  toggle.addEventListener('click',function(){ setMenu(toggle.getAttribute('aria-expanded')!=='true'); });
+  panel.querySelectorAll('a').forEach(function(a){ a.addEventListener('click',function(){ setMenu(false); }); });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape') setMenu(false); });
+
+  // Current section in nav
+  var links = document.querySelectorAll('.nav ul a');
+  var map = {}; links.forEach(function(a){ map[a.getAttribute('href').slice(1)] = a; });
+  if ('IntersectionObserver' in window) {
+    var so = new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ links.forEach(function(a){ a.removeAttribute('aria-current'); }); var a=map[e.target.id]; if(a) a.setAttribute('aria-current','true'); } }); },{rootMargin:'-40% 0px -55% 0px'});
+    Object.keys(map).forEach(function(id){ var s=document.getElementById(id); if(s) so.observe(s); });
+  }
+
+  // Form
+  var form=document.getElementById('form'), statusEl=document.getElementById('status');
+  function flag(id,bad){ document.getElementById('f-'+id).classList.toggle('err',bad); document.getElementById(id).setAttribute('aria-invalid',bad?'true':'false'); }
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var nom=form.nom.value.trim(), email=form.email.value.trim(), profil=form.profil.value, msg=form.msg.value.trim();
+    var okNom=nom.length>0, okEmail=/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email), okProfil=profil!=='', okMsg=msg.length>=10;
+    flag('nom',!okNom); flag('email',!okEmail); flag('profil',!okProfil); flag('msg',!okMsg);
+    if(!(okNom&&okEmail&&okProfil&&okMsg)){ var first=form.querySelector('.err input, .err select, .err textarea'); if(first) first.focus(); return; }
+    var btn=form.querySelector('button[type="submit"]');
+    btn.disabled=true; statusEl.textContent='Envoi en cours.';
+    fetch('/api/contact',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({nom:nom,email:email,profil:profil,msg:msg,website:form.website.value})})
+      .then(function(r){ if(!r.ok) throw new Error('fail'); form.reset(); statusEl.textContent='Message envoyé. Merci, je vous réponds par email.'; })
+      .catch(function(){ statusEl.textContent='Envoi impossible. Réessayez, ou écrivez directement à agassemflorentin@gmail.com.'; })
+      .then(function(){ btn.disabled=false; });
+  });
+})();
+</script>
+</body>
+</html>
